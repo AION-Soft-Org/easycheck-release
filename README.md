@@ -20,9 +20,9 @@ Durante il periodo di prova sono attive le seguenti funzionalità:
 | Archivio e ricerca assegni | ✅ |
 | Modalità batch | ✅ |
 | OCR importo e data | ✅ (fino a 100 assegni/mese) |
-| Export CSV | ❌ |
-| Statistiche avanzate | ❌ |
-| Multi-postazione SQL Server | ❌ |
+| Export CSV | ✅ |
+| Statistiche avanzate | ✅ |
+| Multi-postazione SQL Server | ✅ |
 
 Negli ultimi 3 giorni di prova l'app mostra un avviso di scadenza imminente. Allo scadere dei 15 giorni è necessario attivare una licenza Standard o Professional per continuare a utilizzare il software.
 
